@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "a8e1e52e-38d8-430d-8e52-9553456a3f61",
+    "source": "sentinel",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash 7b7a4a5097ffec2dc4cb89143c60366af24cbee9515376491652a18faabe8a17 executed as rundll32.exe on WKSTN-1473.",
+      "idx": 91
+    },
+    "log_snippets": [
+      "Known-bad hash 7b7a4a5097ffec2dc4cb89143c60366af24cbee9515376491652a18faabe8a17 executed as rundll32.exe on WKSTN-1473."
+    ],
+    "received_at": "2026-11-16T15:20:17.222061Z"
+  },
+  {
+    "id": "cd2325f6-c55f-4dbe-a1f3-05bf32660a1f",
+    "source": "sentinel",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 111 distinct accounts from source IP 88.240.202.130 within a 10-minute window.",
+      "idx": 11
+    },
+    "log_snippets": [
+      "Multiple failed logins for 111 distinct accounts from source IP 88.240.202.130 within a 10-minute window."
+    ],
+    "received_at": "2026-11-19T21:20:17.220938Z"
+  },
+  {
+    "id": "213f5472-4c2e-49bd-80e2-924f7ee3b325",
+    "source": "sentinel",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-7529: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 64
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-7529: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-11-18T18:20:17.221652Z"
+  },
+  {
+    "id": "c04e792c-7a1b-44a5-88c8-29e7e44d1ae4",
+    "source": "edr",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "165 consecutive failed login attempts for account 'user481' from 81.39.113.18.",
+      "idx": 17
+    },
+    "log_snippets": [
+      "165 consecutive failed login attempts for account 'user481' from 81.39.113.18."
+    ],
+    "received_at": "2026-08-31T14:20:17.221015Z"
+  },
+  {
+    "id": "a61fb406-f21e-4536-b026-77fd37bba5af",
+    "source": "crowdstrike",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-2137: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 75
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-2137: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-09-12T23:20:17.221791Z"
+  },
+  {
+    "id": "88c4f10e-6b65-4b8a-be75-005e18b0b492",
+    "source": "edr",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 92 distinct accounts from source IP 48.248.14.65 within a 10-minute window.",
+      "idx": 9
+    },
+    "log_snippets": [
+      "Multiple failed logins for 92 distinct accounts from source IP 48.248.14.65 within a 10-minute window."
+    ],
+    "received_at": "2026-10-26T06:20:17.220913Z"
+  },
+  {
+    "id": "d4b55dd3-7fa1-483b-bc50-e2513f1b8573",
+    "source": "crowdstrike",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 116 distinct accounts from source IP 212.188.152.69 within a 10-minute window.",
+      "idx": 8
+    },
+    "log_snippets": [
+      "Multiple failed logins for 116 distinct accounts from source IP 212.188.152.69 within a 10-minute window."
+    ],
+    "received_at": "2026-09-27T15:20:17.220898Z"
+  },
+  {
+    "id": "c1f2afc7-1b22-4464-848e-5c90137b3270",
+    "source": "crowdstrike",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (353 MB) from WKSTN-1268 to external IP 17.203.139.165 over non-standard port.",
+      "idx": 76
+    },
+    "log_snippets": [
+      "Large outbound transfer (353 MB) from WKSTN-1268 to external IP 17.203.139.165 over non-standard port."
+    ],
+    "received_at": "2026-09-12T21:20:17.221804Z"
+  },
+  {
+    "id": "1df7cd4e-0f6a-4d5a-8d17-ef8889c04a09",
+    "source": "edr",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "128 consecutive failed login attempts for account 'user892' from 248.207.76.192.",
+      "idx": 13
+    },
+    "log_snippets": [
+      "128 consecutive failed login attempts for account 'user892' from 248.207.76.192."
+    ],
+    "received_at": "2026-09-05T10:20:17.220965Z"
+  },
+  {
+    "id": "48f446c0-8457-4976-b323-893bc0be37b6",
+    "source": "edr",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-5819: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 72
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-5819: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-11-16T14:20:17.221753Z"
+  },
+  {
+    "id": "2cd88e87-568e-4c42-8fbc-698e41e98fdd",
+    "source": "splunk",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash 4010161a944181a2261e497a94fd22b9d180127bdf979f5ab642010fd3aa6ac3 executed as rundll32.exe on WKSTN-9570.",
+      "idx": 92
+    },
+    "log_snippets": [
+      "Known-bad hash 4010161a944181a2261e497a94fd22b9d180127bdf979f5ab642010fd3aa6ac3 executed as rundll32.exe on WKSTN-9570."
+    ],
+    "received_at": "2026-10-19T16:20:17.222083Z"
+  },
+  {
+    "id": "8f2ba98d-e410-4a8c-bebb-0406d4981e55",
+    "source": "edr",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user123' added to Domain Admins group by non-admin process on WKSTN-1146.",
+      "idx": 61
+    },
+    "log_snippets": [
+      "Account 'user123' added to Domain Admins group by non-admin process on WKSTN-1146."
+    ],
+    "received_at": "2026-09-04T04:20:17.221615Z"
+  },
+  {
+    "id": "d5aa2be9-11fe-4591-b12b-76cb62e4a54f",
+    "source": "crowdstrike",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user631' clicked a link in an email from spoofed domain secure-login-242.com; credential-harvesting page detected.",
+      "idx": 34
+    },
+    "log_snippets": [
+      "User 'user631' clicked a link in an email from spoofed domain secure-login-242.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-09-30T06:20:17.221279Z"
+  },
+  {
+    "id": "1b3f09c4-bc89-443e-b158-692448397ac7",
+    "source": "edr",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-5792: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 65
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-5792: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-10-18T02:20:17.221664Z"
+  },
+  {
+    "id": "59ba7edd-b96c-4f73-93d3-6c69291c70e3",
+    "source": "crowdstrike",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "170 consecutive failed login attempts for account 'user19' from 172.109.131.93.",
+      "idx": 18
+    },
+    "log_snippets": [
+      "170 consecutive failed login attempts for account 'user19' from 172.109.131.93."
+    ],
+    "received_at": "2026-10-10T23:20:17.221027Z"
+  },
+  {
+    "id": "6cfd6389-4757-4777-96ff-d79a1b549d98",
+    "source": "crowdstrike",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user141' clicked a link in an email from spoofed domain secure-login-962.com; credential-harvesting page detected.",
+      "idx": 29
+    },
+    "log_snippets": [
+      "User 'user141' clicked a link in an email from spoofed domain secure-login-962.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-09-13T02:20:17.221216Z"
+  },
+  {
+    "id": "66675e4b-6150-4d29-99c6-14d8082fa40c",
+    "source": "sentinel",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "78 consecutive failed login attempts for account 'user442' from 138.3.217.28.",
+      "idx": 23
+    },
+    "log_snippets": [
+      "78 consecutive failed login attempts for account 'user442' from 138.3.217.28."
+    ],
+    "received_at": "2026-11-24T16:20:17.221137Z"
+  },
+  {
+    "id": "09e0cb70-21d1-45ac-b2b2-0342002638ec",
+    "source": "crowdstrike",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user641' clicked a link in an email from spoofed domain secure-login-607.com; credential-harvesting page detected.",
+      "idx": 31
+    },
+    "log_snippets": [
+      "User 'user641' clicked a link in an email from spoofed domain secure-login-607.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-09-10T05:20:17.221240Z"
+  },
+  {
+    "id": "d145a53e-71a1-4073-980b-a2236f02cf3b",
+    "source": "splunk",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "16 consecutive failed login attempts for account 'user324' from 203.52.227.11.",
+      "idx": 20
+    },
+    "log_snippets": [
+      "16 consecutive failed login attempts for account 'user324' from 203.52.227.11."
+    ],
+    "received_at": "2026-11-13T06:20:17.221093Z"
+  },
+  {
+    "id": "ce0e47cc-8be6-4e23-94e2-39a0b0055b63",
+    "source": "edr",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 44 distinct accounts from source IP 49.76.56.248 within a 10-minute window.",
+      "idx": 3
+    },
+    "log_snippets": [
+      "Multiple failed logins for 44 distinct accounts from source IP 49.76.56.248 within a 10-minute window."
+    ],
+    "received_at": "2026-10-23T05:20:17.220822Z"
+  },
+  {
+    "id": "03b532d9-c3e7-442b-af74-86876c276649",
+    "source": "sentinel",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash 5f20caae0aba846a84be048eb738cabec63405bb2f4188c20c93cbf105a50a14 executed as powershell.exe on WKSTN-2389.",
+      "idx": 95
+    },
+    "log_snippets": [
+      "Known-bad hash 5f20caae0aba846a84be048eb738cabec63405bb2f4188c20c93cbf105a50a14 executed as powershell.exe on WKSTN-2389."
+    ],
+    "received_at": "2026-11-26T16:20:17.222125Z"
+  },
+  {
+    "id": "2fadb388-ad93-49dd-98bf-9c8c9dd5d110",
+    "source": "crowdstrike",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "37 consecutive failed login attempts for account 'user96' from 161.78.158.137.",
+      "idx": 22
+    },
+    "log_snippets": [
+      "37 consecutive failed login attempts for account 'user96' from 161.78.158.137."
+    ],
+    "received_at": "2026-09-04T09:20:17.221124Z"
+  },
+  {
+    "id": "b2f9ca53-e220-4ff6-a111-7dddbb61ad76",
+    "source": "sentinel",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user246' added to Domain Admins group by non-admin process on WKSTN-5664.",
+      "idx": 60
+    },
+    "log_snippets": [
+      "Account 'user246' added to Domain Admins group by non-admin process on WKSTN-5664."
+    ],
+    "received_at": "2026-09-06T17:20:17.221603Z"
+  },
+  {
+    "id": "a3a0599f-03da-4f13-8fa4-8bb094023e7d",
+    "source": "sentinel",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash 7b9c8777d5ca6368febadb9cb8183990937e1e20c3be7c960d066d5411224146 executed as svchost.exe on WKSTN-6534.",
+      "idx": 97
+    },
+    "log_snippets": [
+      "Known-bad hash 7b9c8777d5ca6368febadb9cb8183990937e1e20c3be7c960d066d5411224146 executed as svchost.exe on WKSTN-6534."
+    ],
+    "received_at": "2026-11-06T05:20:17.222149Z"
+  },
+  {
+    "id": "370e8198-f6e1-42f4-b3fc-2536baf8ff93",
+    "source": "crowdstrike",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 123 distinct accounts from source IP 47.13.67.98 within a 10-minute window.",
+      "idx": 7
+    },
+    "log_snippets": [
+      "Multiple failed logins for 123 distinct accounts from source IP 47.13.67.98 within a 10-minute window."
+    ],
+    "received_at": "2026-09-19T15:20:17.220883Z"
+  },
+  {
+    "id": "9f63640e-6b9c-42e3-bbe1-5411df624b13",
+    "source": "sentinel",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "198 consecutive failed login attempts for account 'user662' from 247.74.83.74.",
+      "idx": 25
+    },
+    "log_snippets": [
+      "198 consecutive failed login attempts for account 'user662' from 247.74.83.74."
+    ],
+    "received_at": "2026-09-06T21:20:17.221163Z"
+  },
+  {
+    "id": "f192e3dc-a16e-4ac2-9ef5-499201195ece",
+    "source": "splunk",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (2269 MB) from WKSTN-3344 to external IP 207.203.198.122 over non-standard port.",
+      "idx": 77
+    },
+    "log_snippets": [
+      "Large outbound transfer (2269 MB) from WKSTN-3344 to external IP 207.203.198.122 over non-standard port."
+    ],
+    "received_at": "2026-10-08T19:20:17.221859Z"
+  },
+  {
+    "id": "2c666e24-344e-4585-a213-e31129f74c8f",
+    "source": "crowdstrike",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process rundll32.exe on host WKSTN-3845, consistent with credential dumping.",
+      "idx": 49
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process rundll32.exe on host WKSTN-3845, consistent with credential dumping."
+    ],
+    "received_at": "2026-09-05T13:20:17.221466Z"
+  },
+  {
+    "id": "5cfa9136-68c1-4670-bc5b-2b7406de2a42",
+    "source": "sentinel",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user834' clicked a link in an email from spoofed domain secure-login-789.com; credential-harvesting page detected.",
+      "idx": 33
+    },
+    "log_snippets": [
+      "User 'user834' clicked a link in an email from spoofed domain secure-login-789.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-09-12T08:20:17.221266Z"
+  },
+  {
+    "id": "6da8991d-10e8-4ba5-baeb-22b67cc643d4",
+    "source": "sentinel",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process mshta.exe on host WKSTN-3007, consistent with credential dumping.",
+      "idx": 39
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process mshta.exe on host WKSTN-3007, consistent with credential dumping."
+    ],
+    "received_at": "2026-09-13T06:20:17.221341Z"
+  },
+  {
+    "id": "6d28db39-a7fe-4d53-9862-60cc0d219df7",
+    "source": "splunk",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user490' clicked a link in an email from spoofed domain secure-login-256.com; credential-harvesting page detected.",
+      "idx": 26
+    },
+    "log_snippets": [
+      "User 'user490' clicked a link in an email from spoofed domain secure-login-256.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-11-10T07:20:17.221176Z"
+  },
+  {
+    "id": "9024265c-8579-40f3-aeb9-260b96692b32",
+    "source": "splunk",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user866' clicked a link in an email from spoofed domain secure-login-632.com; credential-harvesting page detected.",
+      "idx": 38
+    },
+    "log_snippets": [
+      "User 'user866' clicked a link in an email from spoofed domain secure-login-632.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-11-25T04:20:17.221329Z"
+  },
+  {
+    "id": "229f1dfb-08e1-4bcb-9997-c9222e62ddfd",
+    "source": "sentinel",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-1067: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 70
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-1067: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-09-09T22:20:17.221729Z"
+  },
+  {
+    "id": "babb4754-1ba3-4345-98ca-adbe9c131546",
+    "source": "edr",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (1704 MB) from WKSTN-8635 to external IP 78.160.160.25 over non-standard port.",
+      "idx": 85
+    },
+    "log_snippets": [
+      "Large outbound transfer (1704 MB) from WKSTN-8635 to external IP 78.160.160.25 over non-standard port."
+    ],
+    "received_at": "2026-10-04T22:20:17.221964Z"
+  },
+  {
+    "id": "ffe88b87-7310-4e45-8de5-8de965cdc20d",
+    "source": "splunk",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process svchost.exe on host WKSTN-1635, consistent with credential dumping.",
+      "idx": 43
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process svchost.exe on host WKSTN-1635, consistent with credential dumping."
+    ],
+    "received_at": "2026-10-29T10:20:17.221391Z"
+  },
+  {
+    "id": "8595523d-ddd3-490e-815b-10d48c6a1523",
+    "source": "sentinel",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash eaaef3b266415f1b6e7a1b3dc472d9f4a662449e5a7025babbb41053efff9b04 executed as rundll32.exe on WKSTN-1339.",
+      "idx": 89
+    },
+    "log_snippets": [
+      "Known-bad hash eaaef3b266415f1b6e7a1b3dc472d9f4a662449e5a7025babbb41053efff9b04 executed as rundll32.exe on WKSTN-1339."
+    ],
+    "received_at": "2026-09-08T18:20:17.222015Z"
+  },
+  {
+    "id": "f0b8fe28-e7cf-425c-b492-4e292d448268",
+    "source": "sentinel",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "60 consecutive failed login attempts for account 'user441' from 194.132.30.89.",
+      "idx": 16
+    },
+    "log_snippets": [
+      "60 consecutive failed login attempts for account 'user441' from 194.132.30.89."
+    ],
+    "received_at": "2026-09-30T09:20:17.221002Z"
+  },
+  {
+    "id": "f64bff22-295b-40dc-8370-35023d6449a1",
+    "source": "edr",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process powershell.exe on host WKSTN-9305, consistent with credential dumping.",
+      "idx": 48
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process powershell.exe on host WKSTN-9305, consistent with credential dumping."
+    ],
+    "received_at": "2026-09-25T06:20:17.221454Z"
+  },
+  {
+    "id": "f6f698f2-fab4-4577-b394-0ba9aad8d8a5",
+    "source": "sentinel",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user512' clicked a link in an email from spoofed domain secure-login-979.com; credential-harvesting page detected.",
+      "idx": 37
+    },
+    "log_snippets": [
+      "User 'user512' clicked a link in an email from spoofed domain secure-login-979.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-11-20T02:20:17.221317Z"
+  },
+  {
+    "id": "c8ded096-41e9-40e0-9eec-7b8be3ddd598",
+    "source": "crowdstrike",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process mshta.exe on host WKSTN-2009, consistent with credential dumping.",
+      "idx": 42
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process mshta.exe on host WKSTN-2009, consistent with credential dumping."
+    ],
+    "received_at": "2026-09-25T12:20:17.221379Z"
+  },
+  {
+    "id": "a5e051ba-0fa6-4bef-aacc-c6fc8bd59f4f",
+    "source": "splunk",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-6592: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 69
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-6592: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-09-21T09:20:17.221717Z"
+  },
+  {
+    "id": "d617b2ca-0be4-44b0-bbc1-08fdd633c2e4",
+    "source": "edr",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user581' clicked a link in an email from spoofed domain secure-login-954.com; credential-harvesting page detected.",
+      "idx": 30
+    },
+    "log_snippets": [
+      "User 'user581' clicked a link in an email from spoofed domain secure-login-954.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-10-19T15:20:17.221228Z"
+  },
+  {
+    "id": "6583e5ee-36ca-4e90-9fb3-b35ad922d029",
+    "source": "edr",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-8595: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 67
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-8595: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-11-04T02:20:17.221692Z"
+  },
+  {
+    "id": "d0e2bf5c-40af-4cbb-9134-5f3cc154ec97",
+    "source": "crowdstrike",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash 27571b645f7f456e4de862b7f8ea73027271e77f871b2534dbd9a3f0c2e37154 executed as powershell.exe on WKSTN-3938.",
+      "idx": 90
+    },
+    "log_snippets": [
+      "Known-bad hash 27571b645f7f456e4de862b7f8ea73027271e77f871b2534dbd9a3f0c2e37154 executed as powershell.exe on WKSTN-3938."
+    ],
+    "received_at": "2026-09-01T03:20:17.222027Z"
+  },
+  {
+    "id": "34a8af1c-a644-40ca-b238-9aeeafb42cae",
+    "source": "splunk",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process rundll32.exe on host WKSTN-6031, consistent with credential dumping.",
+      "idx": 45
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process rundll32.exe on host WKSTN-6031, consistent with credential dumping."
+    ],
+    "received_at": "2026-10-14T17:20:17.221415Z"
+  },
+  {
+    "id": "84e80b21-c447-4414-973a-8209b2676d90",
+    "source": "crowdstrike",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-1194: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 74
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-1194: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-11-19T18:20:17.221779Z"
+  },
+  {
+    "id": "806f98f6-1aa7-444f-ba52-832133631040",
+    "source": "crowdstrike",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (253 MB) from WKSTN-6047 to external IP 123.231.11.36 over non-standard port.",
+      "idx": 81
+    },
+    "log_snippets": [
+      "Large outbound transfer (253 MB) from WKSTN-6047 to external IP 123.231.11.36 over non-standard port."
+    ],
+    "received_at": "2026-10-19T15:20:17.221912Z"
+  },
+  {
+    "id": "dfbc0060-0f36-435b-ab56-2ff41da4ed96",
+    "source": "splunk",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "25 consecutive failed login attempts for account 'user954' from 96.58.8.82.",
+      "idx": 19
+    },
+    "log_snippets": [
+      "25 consecutive failed login attempts for account 'user954' from 96.58.8.82."
+    ],
+    "received_at": "2026-11-22T21:20:17.221067Z"
+  },
+  {
+    "id": "0c15bbac-a43a-4057-b432-aba2ac45177b",
+    "source": "crowdstrike",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user110' added to Domain Admins group by non-admin process on WKSTN-2617.",
+      "idx": 62
+    },
+    "log_snippets": [
+      "Account 'user110' added to Domain Admins group by non-admin process on WKSTN-2617."
+    ],
+    "received_at": "2026-10-25T19:20:17.221627Z"
+  },
+  {
+    "id": "9e9c98ef-17dc-4db6-81d0-55fb3cbf551f",
+    "source": "sentinel",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 63 distinct accounts from source IP 247.173.215.221 within a 10-minute window.",
+      "idx": 10
+    },
+    "log_snippets": [
+      "Multiple failed logins for 63 distinct accounts from source IP 247.173.215.221 within a 10-minute window."
+    ],
+    "received_at": "2026-11-10T04:20:17.220925Z"
+  },
+  {
+    "id": "4a42b7a0-9345-41f9-b7ec-e99d59118ece",
+    "source": "sentinel",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 100 distinct accounts from source IP 111.38.63.136 within a 10-minute window.",
+      "idx": 12
+    },
+    "log_snippets": [
+      "Multiple failed logins for 100 distinct accounts from source IP 111.38.63.136 within a 10-minute window."
+    ],
+    "received_at": "2026-10-24T01:20:17.220951Z"
+  },
+  {
+    "id": "a5613602-3458-48c1-aa18-ea6f75068cdf",
+    "source": "splunk",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (3538 MB) from WKSTN-5859 to external IP 19.99.229.177 over non-standard port.",
+      "idx": 79
+    },
+    "log_snippets": [
+      "Large outbound transfer (3538 MB) from WKSTN-5859 to external IP 19.99.229.177 over non-standard port."
+    ],
+    "received_at": "2026-10-04T09:20:17.221886Z"
+  },
+  {
+    "id": "778bd8d4-b1e8-48b0-83e9-569560ffd9f9",
+    "source": "edr",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 90 distinct accounts from source IP 198.34.164.251 within a 10-minute window.",
+      "idx": 4
+    },
+    "log_snippets": [
+      "Multiple failed logins for 90 distinct accounts from source IP 198.34.164.251 within a 10-minute window."
+    ],
+    "received_at": "2026-10-17T17:20:17.220838Z"
+  },
+  {
+    "id": "3fa718ef-a038-4466-a17a-0042db0584be",
+    "source": "edr",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user475' clicked a link in an email from spoofed domain secure-login-789.com; credential-harvesting page detected.",
+      "idx": 27
+    },
+    "log_snippets": [
+      "User 'user475' clicked a link in an email from spoofed domain secure-login-789.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-10-31T20:20:17.221189Z"
+  },
+  {
+    "id": "939389c7-8360-4cc6-9399-44c7f825f00b",
+    "source": "splunk",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process powershell.exe on host WKSTN-8767, consistent with credential dumping.",
+      "idx": 44
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process powershell.exe on host WKSTN-8767, consistent with credential dumping."
+    ],
+    "received_at": "2026-10-24T07:20:17.221403Z"
+  },
+  {
+    "id": "062d9730-3de4-4013-abeb-c23b46e36650",
+    "source": "edr",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "17 consecutive failed login attempts for account 'user129' from 202.86.63.254.",
+      "idx": 14
+    },
+    "log_snippets": [
+      "17 consecutive failed login attempts for account 'user129' from 202.86.63.254."
+    ],
+    "received_at": "2026-10-04T07:20:17.220978Z"
+  },
+  {
+    "id": "c721d3ac-539c-4bd4-9fc5-070d3baf7667",
+    "source": "edr",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process powershell.exe on host WKSTN-1751, consistent with credential dumping.",
+      "idx": 47
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process powershell.exe on host WKSTN-1751, consistent with credential dumping."
+    ],
+    "received_at": "2026-09-25T01:20:17.221442Z"
+  },
+  {
+    "id": "751c8dd9-225b-4322-a6db-5c53cc94536f",
+    "source": "crowdstrike",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 59 distinct accounts from source IP 168.128.102.227 within a 10-minute window.",
+      "idx": 1
+    },
+    "log_snippets": [
+      "Multiple failed logins for 59 distinct accounts from source IP 168.128.102.227 within a 10-minute window."
+    ],
+    "received_at": "2026-09-20T11:20:17.220778Z"
+  },
+  {
+    "id": "7228b99e-327a-428d-8780-5b87c778d36d",
+    "source": "splunk",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process powershell.exe on host WKSTN-7322, consistent with credential dumping.",
+      "idx": 51
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process powershell.exe on host WKSTN-7322, consistent with credential dumping."
+    ],
+    "received_at": "2026-09-18T21:20:17.221490Z"
+  },
+  {
+    "id": "497c6b29-3e96-4bbf-98fb-811f8bc5aa6d",
+    "source": "edr",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user512' clicked a link in an email from spoofed domain secure-login-753.com; credential-harvesting page detected.",
+      "idx": 36
+    },
+    "log_snippets": [
+      "User 'user512' clicked a link in an email from spoofed domain secure-login-753.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-09-14T10:20:17.221305Z"
+  },
+  {
+    "id": "40f670de-861b-4444-b90f-2553bfdf3deb",
+    "source": "sentinel",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user793' added to Domain Admins group by non-admin process on WKSTN-9099.",
+      "idx": 56
+    },
+    "log_snippets": [
+      "Account 'user793' added to Domain Admins group by non-admin process on WKSTN-9099."
+    ],
+    "received_at": "2026-10-24T23:20:17.221552Z"
+  },
+  {
+    "id": "7bbf901a-7936-4d00-920b-9bb2fa0344af",
+    "source": "crowdstrike",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-9834: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 73
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-9834: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-09-19T23:20:17.221767Z"
+  },
+  {
+    "id": "22b10e75-5965-4632-b3c0-c8f3f792dd0f",
+    "source": "sentinel",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "132 consecutive failed login attempts for account 'user121' from 133.100.234.144.",
+      "idx": 21
+    },
+    "log_snippets": [
+      "132 consecutive failed login attempts for account 'user121' from 133.100.234.144."
+    ],
+    "received_at": "2026-09-06T13:20:17.221111Z"
+  },
+  {
+    "id": "7859d1b3-acbd-49fd-95b0-b966e4972678",
+    "source": "sentinel",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash 3f5e2e90028b761ea8ed71f696dcf1530bcab3dac3ff07b90fa14823ba929b2e executed as rundll32.exe on WKSTN-6269.",
+      "idx": 99
+    },
+    "log_snippets": [
+      "Known-bad hash 3f5e2e90028b761ea8ed71f696dcf1530bcab3dac3ff07b90fa14823ba929b2e executed as rundll32.exe on WKSTN-6269."
+    ],
+    "received_at": "2026-10-28T14:20:17.222175Z"
+  },
+  {
+    "id": "444b5355-d540-4d07-82d8-2999a1dc9835",
+    "source": "splunk",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process powershell.exe on host WKSTN-7251, consistent with credential dumping.",
+      "idx": 50
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process powershell.exe on host WKSTN-7251, consistent with credential dumping."
+    ],
+    "received_at": "2026-10-27T10:20:17.221478Z"
+  },
+  {
+    "id": "15bc2dff-ae5f-4610-8d27-a5f85bd18bf5",
+    "source": "sentinel",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash 4cbab8359d51bd10e77589864767e7fd22b2bd137bf5f9619025f47c290ee3d7 executed as rundll32.exe on WKSTN-6739.",
+      "idx": 96
+    },
+    "log_snippets": [
+      "Known-bad hash 4cbab8359d51bd10e77589864767e7fd22b2bd137bf5f9619025f47c290ee3d7 executed as rundll32.exe on WKSTN-6739."
+    ],
+    "received_at": "2026-11-11T13:20:17.222137Z"
+  },
+  {
+    "id": "86841ed5-44f2-4f1d-81e0-152027c082d3",
+    "source": "edr",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process svchost.exe on host WKSTN-9882, consistent with credential dumping.",
+      "idx": 40
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process svchost.exe on host WKSTN-9882, consistent with credential dumping."
+    ],
+    "received_at": "2026-10-15T16:20:17.221354Z"
+  },
+  {
+    "id": "f6ea48ec-cf00-4934-9b55-485e4e4fe0d8",
+    "source": "splunk",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user351' added to Domain Admins group by non-admin process on WKSTN-8807.",
+      "idx": 57
+    },
+    "log_snippets": [
+      "Account 'user351' added to Domain Admins group by non-admin process on WKSTN-8807."
+    ],
+    "received_at": "2026-11-03T12:20:17.221563Z"
+  },
+  {
+    "id": "999196d8-5e00-453e-969f-f673221eab08",
+    "source": "sentinel",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash de0169134550e42b8abe77d119cfd01ade2478b1a52d76c3c5815c5a2c63c667 executed as mshta.exe on WKSTN-3598.",
+      "idx": 94
+    },
+    "log_snippets": [
+      "Known-bad hash de0169134550e42b8abe77d119cfd01ade2478b1a52d76c3c5815c5a2c63c667 executed as mshta.exe on WKSTN-3598."
+    ],
+    "received_at": "2026-09-21T09:20:17.222112Z"
+  },
+  {
+    "id": "b3de5fdf-b471-4780-b79c-9aa7b3b5ac6d",
+    "source": "splunk",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user520' added to Domain Admins group by non-admin process on WKSTN-7637.",
+      "idx": 53
+    },
+    "log_snippets": [
+      "Account 'user520' added to Domain Admins group by non-admin process on WKSTN-7637."
+    ],
+    "received_at": "2026-10-02T01:20:17.221515Z"
+  },
+  {
+    "id": "9efa9614-7971-4a62-ab7c-b44704adf158",
+    "source": "edr",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (565 MB) from WKSTN-4097 to external IP 89.108.114.189 over non-standard port.",
+      "idx": 80
+    },
+    "log_snippets": [
+      "Large outbound transfer (565 MB) from WKSTN-4097 to external IP 89.108.114.189 over non-standard port."
+    ],
+    "received_at": "2026-10-01T20:20:17.221899Z"
+  },
+  {
+    "id": "1ac65da6-0557-4c39-9f02-d3c4f97b21c8",
+    "source": "sentinel",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (953 MB) from WKSTN-8633 to external IP 132.59.105.29 over non-standard port.",
+      "idx": 84
+    },
+    "log_snippets": [
+      "Large outbound transfer (953 MB) from WKSTN-8633 to external IP 132.59.105.29 over non-standard port."
+    ],
+    "received_at": "2026-11-04T18:20:17.221951Z"
+  },
+  {
+    "id": "a37ca979-3826-4946-9381-5446637cc3bb",
+    "source": "edr",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user742' clicked a link in an email from spoofed domain secure-login-949.com; credential-harvesting page detected.",
+      "idx": 28
+    },
+    "log_snippets": [
+      "User 'user742' clicked a link in an email from spoofed domain secure-login-949.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-09-21T05:20:17.221203Z"
+  },
+  {
+    "id": "3424208b-878b-401e-9715-15ff42b8752a",
+    "source": "crowdstrike",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 103 distinct accounts from source IP 231.148.49.66 within a 10-minute window.",
+      "idx": 5
+    },
+    "log_snippets": [
+      "Multiple failed logins for 103 distinct accounts from source IP 231.148.49.66 within a 10-minute window."
+    ],
+    "received_at": "2026-08-29T14:20:17.220854Z"
+  },
+  {
+    "id": "553ca726-86e9-4c97-a7fe-3b8fa6317606",
+    "source": "splunk",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash 0734d651d6679bf068beed300984ae19a762b7789aedb7eb66fa57f23b17227c executed as svchost.exe on WKSTN-8947.",
+      "idx": 93
+    },
+    "log_snippets": [
+      "Known-bad hash 0734d651d6679bf068beed300984ae19a762b7789aedb7eb66fa57f23b17227c executed as svchost.exe on WKSTN-8947."
+    ],
+    "received_at": "2026-09-24T21:20:17.222098Z"
+  },
+  {
+    "id": "b8323a01-5114-4214-be32-4fd58504f09d",
+    "source": "sentinel",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process svchost.exe on host WKSTN-1313, consistent with credential dumping.",
+      "idx": 46
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process svchost.exe on host WKSTN-1313, consistent with credential dumping."
+    ],
+    "received_at": "2026-11-05T05:20:17.221427Z"
+  },
+  {
+    "id": "497d2197-fee1-4fef-a5c0-e188a9099ad9",
+    "source": "edr",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user36' added to Domain Admins group by non-admin process on WKSTN-9480.",
+      "idx": 63
+    },
+    "log_snippets": [
+      "Account 'user36' added to Domain Admins group by non-admin process on WKSTN-9480."
+    ],
+    "received_at": "2026-11-10T20:20:17.221640Z"
+  },
+  {
+    "id": "c7951f8b-d828-4ad6-a6ef-b900edcce415",
+    "source": "crowdstrike",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user964' added to Domain Admins group by non-admin process on WKSTN-4450.",
+      "idx": 59
+    },
+    "log_snippets": [
+      "Account 'user964' added to Domain Admins group by non-admin process on WKSTN-4450."
+    ],
+    "received_at": "2026-09-05T18:20:17.221591Z"
+  },
+  {
+    "id": "189f6195-79ab-4ff6-bd48-5e78f58c708f",
+    "source": "splunk",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-8258: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 66
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-8258: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-10-21T16:20:17.221676Z"
+  },
+  {
+    "id": "229e9474-a71e-4fa0-8933-4409bba84df5",
+    "source": "sentinel",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "85 consecutive failed login attempts for account 'user384' from 110.81.171.66.",
+      "idx": 15
+    },
+    "log_snippets": [
+      "85 consecutive failed login attempts for account 'user384' from 110.81.171.66."
+    ],
+    "received_at": "2026-10-01T17:20:17.220991Z"
+  },
+  {
+    "id": "c1d06965-9e1b-4b0d-9e1b-544dfdd7bd37",
+    "source": "edr",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user666' clicked a link in an email from spoofed domain secure-login-409.com; credential-harvesting page detected.",
+      "idx": 35
+    },
+    "log_snippets": [
+      "User 'user666' clicked a link in an email from spoofed domain secure-login-409.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-10-07T21:20:17.221292Z"
+  },
+  {
+    "id": "fb4a3ceb-9626-4a35-8d0d-09b068e1051f",
+    "source": "edr",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user815' added to Domain Admins group by non-admin process on WKSTN-1182.",
+      "idx": 52
+    },
+    "log_snippets": [
+      "Account 'user815' added to Domain Admins group by non-admin process on WKSTN-1182."
+    ],
+    "received_at": "2026-11-01T22:20:17.221503Z"
+  },
+  {
+    "id": "874d96f7-d846-4221-9ab2-87a141d4973f",
+    "source": "sentinel",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user440' added to Domain Admins group by non-admin process on WKSTN-7246.",
+      "idx": 55
+    },
+    "log_snippets": [
+      "Account 'user440' added to Domain Admins group by non-admin process on WKSTN-7246."
+    ],
+    "received_at": "2026-10-08T18:20:17.221540Z"
+  },
+  {
+    "id": "998553f2-1bf3-472e-b4ac-68b596891b4a",
+    "source": "splunk",
+    "attack_category_label": "credential_theft",
+    "raw_payload": {
+      "description": "LSASS memory access detected by process powershell.exe on host WKSTN-1020, consistent with credential dumping.",
+      "idx": 41
+    },
+    "log_snippets": [
+      "LSASS memory access detected by process powershell.exe on host WKSTN-1020, consistent with credential dumping."
+    ],
+    "received_at": "2026-10-09T19:20:17.221367Z"
+  },
+  {
+    "id": "c7cfdbed-092f-4794-a4ed-7e9c33ac2915",
+    "source": "splunk",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 17 distinct accounts from source IP 143.64.235.218 within a 10-minute window.",
+      "idx": 6
+    },
+    "log_snippets": [
+      "Multiple failed logins for 17 distinct accounts from source IP 143.64.235.218 within a 10-minute window."
+    ],
+    "received_at": "2026-09-05T17:20:17.220867Z"
+  },
+  {
+    "id": "ed12504e-c43c-4f9c-8899-aefdd194c4bd",
+    "source": "crowdstrike",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (3020 MB) from WKSTN-6104 to external IP 30.210.34.237 over non-standard port.",
+      "idx": 83
+    },
+    "log_snippets": [
+      "Large outbound transfer (3020 MB) from WKSTN-6104 to external IP 30.210.34.237 over non-standard port."
+    ],
+    "received_at": "2026-10-12T18:20:17.221938Z"
+  },
+  {
+    "id": "c4121987-d0ac-4bd3-b55e-774d8b9bab54",
+    "source": "crowdstrike",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (2406 MB) from WKSTN-3034 to external IP 7.203.1.40 over non-standard port.",
+      "idx": 82
+    },
+    "log_snippets": [
+      "Large outbound transfer (2406 MB) from WKSTN-3034 to external IP 7.203.1.40 over non-standard port."
+    ],
+    "received_at": "2026-11-12T17:20:17.221924Z"
+  },
+  {
+    "id": "f816eab5-9d31-4245-8e41-50a34bd74e78",
+    "source": "crowdstrike",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user154' added to Domain Admins group by non-admin process on WKSTN-6934.",
+      "idx": 54
+    },
+    "log_snippets": [
+      "Account 'user154' added to Domain Admins group by non-admin process on WKSTN-6934."
+    ],
+    "received_at": "2026-09-04T17:20:17.221527Z"
+  },
+  {
+    "id": "990e3405-5e58-4ef2-afbe-797d68fa8dba",
+    "source": "sentinel",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 168 distinct accounts from source IP 29.7.190.71 within a 10-minute window.",
+      "idx": 0
+    },
+    "log_snippets": [
+      "Multiple failed logins for 168 distinct accounts from source IP 29.7.190.71 within a 10-minute window."
+    ],
+    "received_at": "2026-09-15T08:20:17.220667Z"
+  },
+  {
+    "id": "aad77484-3504-4714-a5da-efc26be8e1ab",
+    "source": "edr",
+    "attack_category_label": "privilege_escalation",
+    "raw_payload": {
+      "description": "Account 'user739' added to Domain Admins group by non-admin process on WKSTN-8081.",
+      "idx": 58
+    },
+    "log_snippets": [
+      "Account 'user739' added to Domain Admins group by non-admin process on WKSTN-8081."
+    ],
+    "received_at": "2026-11-06T01:20:17.221578Z"
+  },
+  {
+    "id": "9fc5d486-fe77-4aed-87cc-a907b6f2689d",
+    "source": "sentinel",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-8426: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 71
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-8426: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-10-02T08:20:17.221741Z"
+  },
+  {
+    "id": "3a7fe1e2-846b-4e8c-aece-3de9e7980d6a",
+    "source": "sentinel",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (2003 MB) from WKSTN-7649 to external IP 69.211.74.166 over non-standard port.",
+      "idx": 87
+    },
+    "log_snippets": [
+      "Large outbound transfer (2003 MB) from WKSTN-7649 to external IP 69.211.74.166 over non-standard port."
+    ],
+    "received_at": "2026-10-11T15:20:17.221990Z"
+  },
+  {
+    "id": "a689a771-ddf0-490b-a2cf-e76fa1c4be78",
+    "source": "sentinel",
+    "attack_category_label": "phishing",
+    "raw_payload": {
+      "description": "User 'user109' clicked a link in an email from spoofed domain secure-login-110.com; credential-harvesting page detected.",
+      "idx": 32
+    },
+    "log_snippets": [
+      "User 'user109' clicked a link in an email from spoofed domain secure-login-110.com; credential-harvesting page detected."
+    ],
+    "received_at": "2026-09-13T03:20:17.221254Z"
+  },
+  {
+    "id": "065374fd-737f-4a95-a3b4-4a54c3453328",
+    "source": "edr",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (1092 MB) from WKSTN-6503 to external IP 185.50.162.92 over non-standard port.",
+      "idx": 78
+    },
+    "log_snippets": [
+      "Large outbound transfer (1092 MB) from WKSTN-6503 to external IP 185.50.162.92 over non-standard port."
+    ],
+    "received_at": "2026-08-28T10:20:17.221874Z"
+  },
+  {
+    "id": "10318d4d-b128-4560-8f3d-38cceaeb97b8",
+    "source": "sentinel",
+    "attack_category_label": "powershell_abuse",
+    "raw_payload": {
+      "description": "Encoded PowerShell command executed on WKSTN-6424: base64 payload decoded to a download-and-execute pattern.",
+      "idx": 68
+    },
+    "log_snippets": [
+      "Encoded PowerShell command executed on WKSTN-6424: base64 payload decoded to a download-and-execute pattern."
+    ],
+    "received_at": "2026-11-18T21:20:17.221705Z"
+  },
+  {
+    "id": "e85dbdd3-41d3-4ca1-b159-2dc94b12927a",
+    "source": "sentinel",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash e4fe039388f45810ae0891ca297d8c2823ff80df9a20e44afd3d42811bdbfe38 executed as mshta.exe on WKSTN-3334.",
+      "idx": 98
+    },
+    "log_snippets": [
+      "Known-bad hash e4fe039388f45810ae0891ca297d8c2823ff80df9a20e44afd3d42811bdbfe38 executed as mshta.exe on WKSTN-3334."
+    ],
+    "received_at": "2026-10-17T09:20:17.222162Z"
+  },
+  {
+    "id": "d2613100-184e-4dde-9dc3-925b15280e81",
+    "source": "splunk",
+    "attack_category_label": "malware_execution",
+    "raw_payload": {
+      "description": "Known-bad hash 84f5c1dd6e6f41d33eeaec60ddf76dbeddb859db700aac26a5128fdcdac57b4a executed as powershell.exe on WKSTN-4926.",
+      "idx": 88
+    },
+    "log_snippets": [
+      "Known-bad hash 84f5c1dd6e6f41d33eeaec60ddf76dbeddb859db700aac26a5128fdcdac57b4a executed as powershell.exe on WKSTN-4926."
+    ],
+    "received_at": "2026-10-16T21:20:17.222003Z"
+  },
+  {
+    "id": "0c3a40dd-07a4-4677-bc22-8d1000d92107",
+    "source": "crowdstrike",
+    "attack_category_label": "password_spraying",
+    "raw_payload": {
+      "description": "Multiple failed logins for 59 distinct accounts from source IP 238.139.194.187 within a 10-minute window.",
+      "idx": 2
+    },
+    "log_snippets": [
+      "Multiple failed logins for 59 distinct accounts from source IP 238.139.194.187 within a 10-minute window."
+    ],
+    "received_at": "2026-09-16T09:20:17.220804Z"
+  },
+  {
+    "id": "1220e618-d4bf-42a4-9b5d-52a8e5013c7e",
+    "source": "splunk",
+    "attack_category_label": "data_exfiltration",
+    "raw_payload": {
+      "description": "Large outbound transfer (4740 MB) from WKSTN-6282 to external IP 121.151.6.253 over non-standard port.",
+      "idx": 86
+    },
+    "log_snippets": [
+      "Large outbound transfer (4740 MB) from WKSTN-6282 to external IP 121.151.6.253 over non-standard port."
+    ],
+    "received_at": "2026-11-18T10:20:17.221978Z"
+  },
+  {
+    "id": "825afb7e-f953-4b72-bada-dd1744136f32",
+    "source": "splunk",
+    "attack_category_label": "brute_force",
+    "raw_payload": {
+      "description": "112 consecutive failed login attempts for account 'user421' from 39.106.177.53.",
+      "idx": 24
+    },
+    "log_snippets": [
+      "112 consecutive failed login attempts for account 'user421' from 39.106.177.53."
+    ],
+    "received_at": "2026-09-27T15:20:17.221149Z"
+  }
+]
